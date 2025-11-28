@@ -1,0 +1,85 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pickle
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Project-specific
+# -------------------------
+
+# Data files (you can keep raw, but ignore large or sensitive data)
+data/*.csv
+data/*.xlsx
+data/*.json
+data/*.parquet
+data/*.db
+data/raw/
+data/*
+
+# Allow cleaned or example data if needed
+!data/README.md
+
+# Outputs
+outputs/
+reports/
+figures/
+charts/
+
+# Folium maps
+*.html
+
+# Dash cache
+*.cache/
+.cache/
+
+# SQL files
+*.sqlite
+*.db
+
+# Model files
+*.h5
+*.hdf5
+*.joblib
+*.sav
+*.model
+
+# PDFs and generated docs
+*.pdf
+
+# Environment variables
+.env
+*.env
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
